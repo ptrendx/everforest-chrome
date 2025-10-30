@@ -9,8 +9,11 @@
     "128": "images/icon128.png"
   },
   "theme": {
+    "images": {
+      "theme_ntp_background": "images/Background2.png"
+    },
     "colors": {
-      "frame": [45, 53, 59],
+      "frame": [60,72,65],
       "frame_inactive": [45, 53, 59],
       "frame_incognito": [61, 72, 77],
       "frame_incognito_inactive": [61, 72, 77],
